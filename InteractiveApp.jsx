@@ -131,7 +131,7 @@ function InteractiveApp() {
           },
           this
         ),
-        actions.length > 0 && /* @__PURE__ */ jsxDEV(
+        /* @__PURE__ */ jsxDEV(
           ReplayPlayer,
           {
             playerKey,
@@ -142,7 +142,7 @@ function InteractiveApp() {
           {
             fileName: "<stdin>",
             lineNumber: 154,
-            columnNumber: 9
+            columnNumber: 7
           },
           this
         ),
@@ -156,7 +156,7 @@ function InteractiveApp() {
           false,
           {
             fileName: "<stdin>",
-            lineNumber: 160,
+            lineNumber: 159,
             columnNumber: 7
           },
           this
